@@ -1,0 +1,7 @@
+pandas
+matplotlib
+seaborn
+openpyxl
+jupyter
+ipykernel
+notebook
