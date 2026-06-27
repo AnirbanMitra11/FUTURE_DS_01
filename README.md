@@ -11,7 +11,7 @@
 | Task | Title | Status |
 |------|-------|--------|
 | Task 1 | Business Sales Performance Analytics | ✅ Complete |
-| Task 2 | Coming Soon | 🔄 In Progress |
+| Task 2 | Customer Retention & Churn Analysis | ✅ Complete |
 | Task 3 | Coming Soon | 🔄 In Progress |
 
 ---
